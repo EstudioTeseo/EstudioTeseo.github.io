@@ -160,7 +160,7 @@ h2{font-size:clamp(32px,4vw,46px)}
 .acciones{display:flex;flex-wrap:wrap;gap:12px}
 .nota-idea{font-size:15px;color:var(--mute);margin:16px 0 0}
 .portada-img{align-self:end;display:flex;justify-content:center}
-.portada-img img{width:100%;max-width:470px;height:auto;border-radius:20px 20px 0 0}
+.portada-img img{width:100%;max-width:340px;height:auto}
 @media (max-width:760px){
  .portada-grid{grid-template-columns:1fr;gap:0}
  .portada-txt{padding-bottom:8px}
@@ -173,7 +173,7 @@ h2{font-size:clamp(32px,4vw,46px)}
 .conoce{background:#EAE7E2;padding:80px 0}
 .conoce-grid{display:grid;grid-template-columns:220px minmax(0,1fr);gap:48px;align-items:center;max-width:980px}
 .conoce-img{width:220px;height:220px;border-radius:50%;overflow:hidden;background:#EAE7E2;border:4px solid var(--paper)}
-.conoce-img img{width:100%;height:100%;object-fit:cover;object-position:50% 14%;transform:scale(1.9);transform-origin:50% 14%}
+.conoce-img img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;transform:scale(1.45);transform-origin:38% 9%}
 .conoce h2{margin-bottom:16px}
 .conoce p{margin:0 0 14px;max-width:38em}
 .conoce .btn{margin-top:10px}
