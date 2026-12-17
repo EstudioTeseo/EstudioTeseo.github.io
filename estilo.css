@@ -183,3 +183,6 @@ h2{font-size:clamp(32px,4vw,46px)}
 .wa-fijo svg{width:28px;height:28px}
 .wa-fijo:hover{background:#1EBE5A}
 @media (max-width:420px){.wa-fijo span{display:none}.wa-fijo{padding:14px}}
+.historia{margin:12px 0 44px}
+.historia h2{font-size:clamp(28px,3.4vw,38px);text-align:center;margin:0 0 18px}
+.historia .galeria{margin-top:26px}
